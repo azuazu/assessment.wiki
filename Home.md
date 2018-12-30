@@ -5,4 +5,4 @@
 Chrome でしか動作しません。
 
 ### 診断結果
-[こちら](list of Results)
+[こちら](list-of-results)
